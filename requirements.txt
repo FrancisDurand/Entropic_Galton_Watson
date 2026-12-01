@@ -1,0 +1,3 @@
+python-flint>=0.9
+scipy        # optional: p-values of the chi-square tests
+matplotlib   # optional: figures of the benchmarks
